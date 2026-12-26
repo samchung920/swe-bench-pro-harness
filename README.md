@@ -153,6 +153,8 @@ src/
 docs/
   harness-flow.png, runs-by-design.png
   PROMPT_CHANGELOG.md   every prompt change and its general reason
+requirements.txt        the one third-party dependency (openai)
+THIRD_PARTY_NOTICES.md  license for the prompt adapted from mini-swe-agent
 ```
 
 The design history is still in the code. `subagent.py` and `expert.py` also serve the multi-agent

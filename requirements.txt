@@ -1,0 +1,3 @@
+# The harness itself needs only the OpenAI client (the version in the course agent image).
+# It also imports the course framework (dispatcher, sandbox), which is not public: see README.
+openai==3.29.0
